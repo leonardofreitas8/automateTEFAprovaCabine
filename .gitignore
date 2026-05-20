@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Travas e Temporários
+*.lock
+tef_type.txt
+
+# Logs
+tef_debug.log
+*.log
+
+# Windows
+NTUSER.DAT*
+ntuser.dat*
+*.regtrans-ms
+*.blf
