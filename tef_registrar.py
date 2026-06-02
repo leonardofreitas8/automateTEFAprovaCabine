@@ -1,7 +1,7 @@
 import os
 import time
 
-REQ_FILE = "C:\\TEF_DIAL\\req\\IntPos.001"
+REQ_FILE = "C:\\Client\\Req\\IntPos.001"
 
 def registrar_terminal():
     print("Iniciando Registro de Terminal (ADM 1001)...")

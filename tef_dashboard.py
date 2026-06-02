@@ -8,15 +8,15 @@ import ctypes
 # Caminhos e Constantes
 LOCK_AUTO = "C:\\Users\\Dell\\tef_automation.lock"
 LOCK_WATCHDOG = "C:\\Users\\Dell\\tef_watchdog.lock"
-INI_PATH = r"C:\TEF_DIAL\PDVCliSiTef.ini"
+INI_PATH = r"C:\Client\PDVCliSiTef.ini"
 TYPE_FILE = "C:\\Users\\Dell\\tef_type.txt"
 
-CORRECT_CONTENT = """[ClientSiTef]
-le=C:\TEF_DIAL\req
-leAux=
-gravaAux=
-nomeAux=
-grava=C:\TEF_DIAL\resp
+CORRECT_CONTENT = r"""[ClientSiTef]
+le=\Client\Req
+leAux= 
+gravaAux= 
+nomeAux= 
+grava=\Client\Resp
 nome=IntPos
 ext=001
 [Restricoes]
@@ -29,7 +29,7 @@ Terminal=SW000001
 [Geral]
 ImpressoraPadrao=
 [Pinpad]
-Porta=6
+Porta=AUTO_USB
 """
 
 # Mapeamento com lógica dinâmica

@@ -1,14 +1,14 @@
 import time
 import os
 
-INI_PATH = r"C:\TEF_DIAL\PDVCliSiTef.ini"
+INI_PATH = r"C:\Client\PDVCliSiTef.ini"
 
-CORRECT_CONTENT = """[ClientSiTef]
-le=C:\TEF_DIAL\req
-leAux=
-gravaAux=
-nomeAux=
-grava=C:\TEF_DIAL\resp
+CORRECT_CONTENT = r"""[ClientSiTef]
+le=\Client\Req
+leAux= 
+gravaAux= 
+nomeAux= 
+grava=\Client\Resp
 nome=IntPos
 ext=001
 [Restricoes]
@@ -21,7 +21,7 @@ Terminal=SW000001
 [Geral]
 ImpressoraPadrao=
 [Pinpad]
-Porta=6
+Porta=AUTO_USB
 """
 
 def monitor_config():

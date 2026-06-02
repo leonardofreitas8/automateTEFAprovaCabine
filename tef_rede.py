@@ -2,9 +2,9 @@ import os
 import time
 import threading
 
-# Caminhos padrão do Gerenciador TEF
-REQ_DIR = "C:\\TEF_DIAL\\req"
-RESP_DIR = "C:\\TEF_DIAL\\resp"
+# Caminhos padrão do Gerenciador TEF Modular (C:\Client)
+REQ_DIR = "C:\\Client\\Req"
+RESP_DIR = "C:\\Client\\Resp"
 REQ_FILE = os.path.join(REQ_DIR, "IntPos.001")
 RESP_FILE = os.path.join(RESP_DIR, "IntPos.001")
 
